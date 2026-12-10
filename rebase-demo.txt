@@ -1,1 +1,2 @@
 First change for the rebase-and-merge practice.
+Second change added in a separate commit.
